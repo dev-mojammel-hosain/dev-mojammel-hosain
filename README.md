@@ -49,23 +49,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dev-mojammel-hosain&show_icons=true&theme=radical" alt="stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-mojammel-hosain&layout=compact&theme=radical" height="170"/>
-</p>
-
----
-
-### 📈 GitHub Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dev-mojammel-hosain&theme=react-dark&bg_color=00000000&hide_border=true" />
-</p>
-
----
-
 ### 📫 Connect with Me
 
 <p align="left">
@@ -82,13 +65,4 @@
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
 </p>
-
----
-
-### 🧠 Fun Fact
-> 💡 I believe design is not just what it looks like… design is how it works.
-
----
-
-_⚡ Powered by passion, caffeine, and clean code_
 
