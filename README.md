@@ -22,11 +22,8 @@
 - 🎯 2025 Goal: Build a profitable **SaaS product**
 - 💬 Ask me about **Web Design, UI/UX, WordPress, Shopify, or AI tools**
 - 📫 Reach me at: **[mojammelkhan567@gmail.com]**
-- 🌐 Portfolio: [Personal Portfolio](https://dev-mojammel-hosain.github.io/jisan/)
+- 🌐 Portfolio: [Personal Portfolio](https://mojammel-hosain.vercel.app/)
 
-  <a href="https://dev-mojammel-hosain.github.io/jisan/down/Mojammel%20Hosain%20Jesan.pdf" target="_blank">
-  <img src="https://img.shields.io/badge/Download%20CV-PDF-blue?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV Badge">
-  </a>
 
 ---
 
@@ -61,7 +58,7 @@
   <a href="https://x.com/MOJAMMELHOSAIN8" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
   </a>
-  <a href="https://dev-mojammel-hosain.github.io/jisan/" target="_blank">
+  <a href="https://mojammel-hosain.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
 </p>
